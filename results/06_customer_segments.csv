@@ -1,0 +1,4 @@
+segment,customers,revenue,revenue_share_pct,avg_orders,repeat_pct
+"1 Wholesale (AOV >= 1,000)",214,4884412.0,28.6,10.5,68.2
+2 Mid (300-999),2449,9040474.0,53.0,7.6,77.2
+3 Small (< 300),3189,3143696.0,18.4,5.0,68.9

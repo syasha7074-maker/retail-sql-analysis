@@ -1,0 +1,7 @@
+issue,line_count
+cancellation lines,19494
+missing customer id,243007
+zero or negative price,6207
+"negative qty, not cancel",3457
+non-product codes,5830
+exact duplicate lines,34335
