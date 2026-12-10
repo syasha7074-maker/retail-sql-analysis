@@ -6,6 +6,8 @@ Wholesale and retail performance analysis of 1,067,371 real transaction lines fr
 
 Built with SQL (SQLite: CTEs, window functions, views), Python (pandas) and matplotlib. ![Dashboard](dashboard.png)
 
+> **Also in this repo:** a [Business Analyst case study on returns & cancellations](ba-case-study/) built on the same data: requirements document, process maps, user stories, UAT test plan and traceability matrix.
+
 ## How to run
 
 ```
